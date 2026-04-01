@@ -1,0 +1,40 @@
+{
+    "name": "NASA Space Dark Theme",
+    "background": "#020617",
+    "foreground": "#FFFFFF",
+    "tableAccent": "#00E5FF",
+    "dataColors": [
+        "#00E5FF",
+        "#7C4DFF",
+        "#00B0FF",
+        "#651FFF",
+        "#00ACC1",
+        "#8E24AA"
+    ],
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [
+                    {
+                        "color": {
+                            "solid": {
+                                "color": "#0B1A2B"
+                            }
+                        },
+                        "transparency": 10
+                    }
+                ],
+                "title": [
+                    {
+                        "color": {
+                            "solid": {
+                                "color": "#FFFFFF"
+                            }
+                        },
+                        "fontSize": 14
+                    }
+                ]
+            }
+        }
+    }
+}
