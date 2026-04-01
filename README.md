@@ -68,6 +68,7 @@ The dataset used in this project is a **simulated satellite telemetry dataset** 
 ---
 
 ## 📷 Dashboard Preview
+<img width="415" height="744" alt="image" src="https://github.com/user-attachments/assets/bbb0aaa0-4082-405d-8811-a1e75156adde" />
 
 
 ---
